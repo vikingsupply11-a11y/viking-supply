@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Viking Supply</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff;
+      color: #1A1A1A;
+    }
+    header {
+      background-color: #1A1A1A;
+      color: #F5C518;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+    header p {
+      margin-top: 5px;
+      font-size: 1.2em;
+    }
+    section.hero {
+      background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80');
+      background-size: cover;
+      background-position: center;
+      height: 500px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+      text-align: center;
+      padding: 0 20px;
+    }
+    section.hero h2 {
+      font-size: 3em;
+      margin-bottom: 20px;
+      max-width: 900px;
+    }
+    section.hero a {
+      background-color: #F5C518;
+      color: #1A1A1A;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 1.2em;
+      transition: background-color 0.3s ease;
+    }
+    section.hero a:hover {
+      background-color: #d4af37;
+    }
+    section.about, section.contact {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    section.about h3, section.contact h3, section.services h3 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #1A1A1A;
+    }
+    section.about p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      color: #333;
+      max-width: 800px;
+      margin: auto;
+    }
+    section.services {
+      background-color: #F5C518;
+      color: #1A1A1A;
+      padding: 60px 20px;
+    }
+    section.services .services-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    section.services .service {
+      flex: 1 1 250px;
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      color: #1A1A1A;
+      text-align: left;
+    }
+    section.services .service h4 {
+      margin-top: 0;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 600px;
+      margin: auto;
+      text-align: left;
+    }
+    form input, form textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    form button {
+      background-color: #1A1A1A;
+      color: #F5C518;
+      padding: 15px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    form button:hover {
+      background-color: #333333;
+    }
+    footer {
+      background-color: #1A1A1A;
+      color: #F5C518;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+    @media (max-width: 700px) {
+      section.services .services-container {
+        flex-direction: column;
+      }
+      section.services .service {
+        flex: 1 1 100%;
+      }
+      section.hero h2 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Viking Supply</h1>
+    <p>Your Gateway to Nordic Excellence</p>
+  </header>
+
+  <section class="hero">
+    <h2>Connecting You to Trusted Nordic Suppliers</h2>
+    <a href="#contact">Get Started</a>
+  </section>
+
+  <section class="about">
+    <h3>About Viking Supply</h3>
+    <p>
+      Viking Supply is your premier partner for sourcing top-tier Nordic suppliers. With deep roots in Scandinavian tradition and a passion for quality, we bridge businesses worldwide with trusted partners from the region. Whether you're looking for manufacturing, logistics, or raw materials, we bring the strength of the Viking spirit to your supply chain.
+    </p>
+  </section>
+
+  <section class="services">
+    <h3>Our Services</h3>
+    <div class="services-container">
+      <div class="service">
+        <h4>Supplier Matching</h4>
+        <p>We connect you to the best suppliers tailored to your industry and needs.</p>
+      </div>
+      <div class="service">
+        <h4>Quality Assurance</h4>
+        <p>Ensuring all partners meet the highest standards for reliability and quality.</p>
+      </div>
+      <div class="service">
+        <h4>Logistics Support</h4>
+        <p>Helping you streamline supply chains for timely and efficient delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h3>Get in Touch</h3>
+    <form action="mailto:vikingsupply@gmail.com" method="POST" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Viking Supply. All rights reserved.</p>
+  </footer>
+</body>
+</html>
